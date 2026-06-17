@@ -1,0 +1,44 @@
+1. class and objects
+class has data/attributes and object can access that attributes.
+class can also have functions/method which only be called manually.
+employee is a class and Sam is an object of class which will be used in functions
+
+
+when you define any function under a class its called a method 
+
+1. The Blueprint (class employee:)
+A class is just a blueprint or a template. Writing the class doesn't create a real employee yet; it just tells Python, "Hey, whenever I make an employee, here is what they look like and what they can do."
+
+2. The Constructor (def __init__(self):)
+This is the magic method that initializes your object.
+
+Think of self as a placeholder for the individual object's name. When you create sam, Python translates self.id into sam.id.
+
+Every time you type employee(), this __init__ block runs automatically, giving that specific employee their starting attributes (id, salary, designation).
+
+3. The Object Instance (sam = employee())
+This is where you use the blueprint to build a real object in memory. sam is an instance of the employee class.
+
+4. The Method (sam.travel("kerala"))
+A function inside a class is called a method.
+
+When you call sam.travel("kerala"), Python automatically passes sam as the first argument (self), and "kerala" matches up with your destination argument.
+
+All the data under the constructor will be called as soon as a we are creating object of the class 
+what is the need of constructor?
+for example you have a feature in python that it will connect to database once its getting executed than for that constructor will be used.
+connections will be define under the constructor.
+any functionality that you don't want user to execute is called under constructor like connecting to database.
+
+
+
+
+2.Why Python is called as OOP(object oriented programing)?
+<class '__main__.employee'> will be the type of object.
+
+advantages of oops:
+1. you can create your own datatype
+2. code reusability
+3. debugging
+4. easy to colab 
+
